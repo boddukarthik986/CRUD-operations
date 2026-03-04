@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": 231147,
+      "name": "Dhanush",
+      "course": "b.des"
+    },
+    {
+      "id": 231068,
+      "name": "Rohan",
+      "course": "MTech"
+    },
+    {
+      "id": 231156,
+      "name": "Harshith",
+      "course": "Phd"
+    },
+    {
+      "id": 231058,
+      "name": "vara",
+      "course": "bba"
+    },
+    {
+      "id": 231115,
+      "name": "munna",
+      "course": "BTECH"
+    },
+    {
+      "id": 231151,
+      "name": "sandeep",
+      "course": "BTECH"
+    },
+    {
+      "id": 1771923191065,
+      "name": "salla",
+      "course": "fail"
+    }
+  ]
+}
